@@ -1,4 +1,4 @@
-# ResolveAI — Human-in-the-Loop Customer Support Ticket Automation.
+# ResolveAI — Human-in-the-Loop Customer Support Ticket Automation..
 
 > **Hackathon Submission:** Deploy or Die: HowToAlgo x GDG on Campus KIIT Hackathon  
 > **Track:** Track A — Business Process Automation  
@@ -86,6 +86,7 @@ ResolveAI is designed with a **Modular AI Service Layer** and a **Deterministic 
 5. **Universal Theme System:** Seamless ☀ **Light Mode** & 🌙 **Dark Mode** toggle with instant reactivity and `localStorage` persistence.
 6. **Editable Decision Workspace:** Human agents can override category, priority, department, or response text before dispatch.
 7. **Complete Audit Trail:** Every event is logged with timestamps, actors (`CUSTOMER`, `AI_SYSTEM`, `HUMAN_AGENT`), and details.
+8. complete end to end result using llm
 
 ---
 
